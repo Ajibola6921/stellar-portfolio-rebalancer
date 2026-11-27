@@ -1,6 +1,6 @@
 {
   "name": "stellar-portfolio-rebalancer",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "private": true,
   "description": "Intelligent portfolio rebalancing service for Stellar ecosystem using Reflector oracles",
   "scripts": {
